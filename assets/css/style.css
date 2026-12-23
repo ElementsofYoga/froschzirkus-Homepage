@@ -372,3 +372,6 @@ body{background:var(--base)}
 /* Navigation mittlere Fensterbreiten */
 @media (min-width:1001px) and (max-width:1240px){.nav-item>a{padding:8px 7px;font-size:.9rem}.header-cta{padding:10px 14px;font-size:.9rem}.site-header .brand img{max-height:40px;width:auto}}
 @media (max-width:1000px){.site-header{backdrop-filter:none}.main-nav{box-shadow:0 12px 24px -12px rgba(0,0,0,.25)}}
+
+/* Raumfotos Kursraum Weiden */
+.gallery--rooms{grid-template-columns:repeat(3,minmax(0,1fr))}.gallery--rooms .media{margin:0}.gallery--rooms img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}@media (max-width:640px){.gallery--rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}
