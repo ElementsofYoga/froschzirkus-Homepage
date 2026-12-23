@@ -39,9 +39,9 @@ p{margin:.6em 0}
 .header-cta{margin:0;white-space:nowrap}
 .nav-toggle{display:none;margin-left:auto;background:none;border:0;padding:10px;cursor:pointer}
 .nav-toggle span:not(.sr){display:block;width:24px;height:2px;background:var(--ink);margin:5px 0}
-@media (max-width:1240px){
+@media (max-width:1000px){
  .nav-toggle{display:block}.header-cta{display:none}
- .main-nav{position:fixed;inset:76px 0 0 0;background:#fff;overflow:auto;padding:16px 24px 40px;display:none;margin:0}
+ .main-nav{position:absolute;top:100%;left:0;right:0;height:calc(100vh - 76px);background:#fff;overflow:auto;padding:16px 24px 40px;display:none;margin:0}
  .main-nav.open{display:block}.nav-list{flex-direction:column}
  .nav-item>a{border:0;font-size:1.05rem}
  .subnav{position:static;display:block;border:0;box-shadow:none;padding:0 0 8px 14px}
@@ -368,3 +368,7 @@ body{background:var(--base)}
 .facts .kk-id{font-weight:700;white-space:nowrap}
 @media (max-width:700px){.facts>div{grid-template-columns:1fr;gap:.2rem}}
 .prose.prose--wide{max-width:var(--max)}@media (max-width:640px){.prose--wide .kutego-box{padding:10px}}
+
+/* Navigation mittlere Fensterbreiten */
+@media (min-width:1001px) and (max-width:1240px){.nav-item>a{padding:8px 7px;font-size:.9rem}.header-cta{padding:10px 14px;font-size:.9rem}.site-header .brand img{max-height:40px;width:auto}}
+@media (max-width:1000px){.site-header{backdrop-filter:none}.main-nav{box-shadow:0 12px 24px -12px rgba(0,0,0,.25)}}
