@@ -375,3 +375,6 @@ body{background:var(--base)}
 
 /* Raumfotos Kursraum Weiden */
 .gallery--rooms{grid-template-columns:repeat(3,minmax(0,1fr))}.gallery--rooms .media{margin:0}.gallery--rooms img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}@media (max-width:640px){.gallery--rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Kein automatischer Dunkelmodus */
+:root{color-scheme:only light}
