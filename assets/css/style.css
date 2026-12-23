@@ -367,3 +367,4 @@ body{background:var(--base)}
 .facts dd{margin:0}
 .facts .kk-id{font-weight:700;white-space:nowrap}
 @media (max-width:700px){.facts>div{grid-template-columns:1fr;gap:.2rem}}
+.prose.prose--wide{max-width:var(--max)}@media (max-width:640px){.prose--wide .kutego-box{padding:10px}}
